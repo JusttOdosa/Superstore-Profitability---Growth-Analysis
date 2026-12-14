@@ -21,7 +21,7 @@ Statistical analysis of Superstore sales in Python: regression, hypothesis tests
 
 **Sizing the fix:** a 20% discount cap would have lifted four-year profit from **USD 286K to about USD 422K (+47%)** even if all deep-discount business were lost. If half of those customers accepted 20% off instead, profit would be about USD 459K.
 
-![Discount vs profit margin](figures/06_discount_margin.png)
+![Discount vs profit margin](06_discount_margin.png)
 
 ---
 
